@@ -8,9 +8,15 @@
 
 Veyra checks GitHub weekly while it’s running and idle. **Update** opens the release page in your browser. Download the MSI and open it to install the new version. You can also choose **Check for updates** from the tray menu.
 
-## In testing · 0.11.4
+## In testing · 0.11.6
 
-**Season** separates the ranked record from the games Veyra can actually review. Open a role to see its champions, win rate, KDA and recorded LP changes. **Next game** links one practice suggestion to the Solo/Duo games behind it.
+**LP history** opens on the full season. Follow the colors as you move between ranks, switch between Solo/Duo and Flex, or zoom in on the last 20 or 100 points. Hover a solid point for its rank, LP and date. Select a linked point to open its match.
+
+![Season LP history on a demonstration account, from Gold through Platinum to Emerald](./assets/lp-history.png)
+
+Your season record includes every ranked game League counts. The chart shows the rank readings Veyra has available. Solid dots mark recorded ranks. Hollow dots mark earlier estimates, which you can hide. Net LP uses the first and last recorded ranks in view.
+
+**Season** breaks down your recorded matches by role and champion. **Next game** links one practice suggestion to the Solo/Duo games behind it.
 
 **Timeline** lines up purchases, fights and objectives with a slider for the recorded snapshots. Select a player in **Graphs** to compare gold, CS, XP or levels with their lane opponent.
 
@@ -72,7 +78,7 @@ Choose an opponent by name or portrait. The left column shows threats to your ch
 
 ### Leaderboard
 
-Switch between EUW, EUNE, NA and KR to see the top 20 standings, LP, wins and losses. Use **Refresh** to check for changes. Player names and recent champion picks depend on regional coverage. The screenshot uses demonstration names and champion selections.
+Switch between EUW, EUNE, NA and KR to see the top 20 standings, LP, wins and losses. Use **Refresh** to check for changes. In the test build, hover over a champion group to see whether it reflects recent Solo/Duo picks or champion mastery. Availability varies by server. The screenshot uses demonstration names and champion selections.
 
 ![Challenger standings with rank colors and region controls](./assets/07-Challenger.png)
 
@@ -92,7 +98,7 @@ The gold icon shows which role you’re editing. A saved hover comes first. If i
 
 ## Profile
 
-Hover over the account name to browse saved profiles. Each day shows wins, losses, win rate, KDA and known LP changes. Click a game for its scoreboard. Veyra retrieves missing players when League has the match on the connected server. Your saved stats stay visible if the lookup fails. Use **Retry** to check again. Click a name to open a public profile with available recent games. Expand a match for damage, gold, vision and KDA. Click the portrait to see that player's match stats. The searchable champion pool combines roles and queues. The timeline shows recorded events. Graphs track gold, XP, CS and levels.
+Hover over the account name to browse saved profiles. Each day shows wins, losses, win rate and KDA. Green and red pills show recorded LP gains and losses. Click a game for its scoreboard. Veyra retrieves missing players when League has the match on the connected server. Your saved stats stay visible if the lookup fails. Use **Retry** to check again. Click a name or portrait to open the player’s public profile. Choose **Stats** in a match to inspect damage, gold, vision and KDA. The searchable champion pool combines roles and queues. The timeline shows recorded events. Graphs track gold, XP, CS and levels.
 
 **Activity** shows play times and win rates. The streak next to a player’s name counts consecutive wins or losses. Season totals and recorded matches are shown separately. League can return the same 20 matches for multiple pages. Older results, individual LP changes and timelines may be unavailable.
 
@@ -138,7 +144,7 @@ The experimental build includes automated ready checks, hovers, bans and spell s
 
 ## Privacy and credits
 
-Settings, champion mastery order, ban history, saved scoreboards, LP records and timelines stay on your PC. Veyra requests regional standings, photos and build statistics from third-party services. Player searches send the requested Riot ID and region to external statistics providers. Build searches send the champion and role without your account ID. Weekly update checks contact GitHub. Champion portraits and names come from Riot Games.
+Settings, champion mastery order, ban history, saved scoreboards, LP records and timelines stay on your PC. The current test build reads public profiles and standings through the connected League client. Optional regional lookups send the requested Riot ID and region to Riot. Checking online champion totals shares the selected profile and server with a statistics service. The public download uses external statistics providers for player searches. Build searches send the champion and role without your account ID. Weekly update checks contact GitHub. Champion portraits and names come from Riot Games.
 
 Veyra isn’t endorsed by Riot Games and doesn’t reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
