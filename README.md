@@ -8,13 +8,15 @@
 
 Veyra checks GitHub weekly while it’s running and idle. **Update** opens the release page in your browser. Download the MSI and open it to install the new version. You can also choose **Check for updates** from the tray menu.
 
-## In testing · 0.11.2
+## In testing · 0.11.4
 
 **Season** separates the ranked record from the games Veyra can actually review. Open a role to see its champions, win rate, KDA and recorded LP changes. **Next game** links one practice suggestion to the Solo/Duo games behind it.
 
 **Timeline** lines up purchases, fights and objectives with a slider for the recorded snapshots. Select a player in **Graphs** to compare gold, CS, XP or levels with their lane opponent.
 
-The leaderboard checks the connected server every minute while open and idle. Other regions show dated snapshots. The download above remains 0.11.1 while testing and release review continue.
+Choose a player’s name or portrait to open their public profile, recent matches and champion pool. Select **My profile** to return. Match and rank coverage depends on the server and the player’s privacy settings.
+
+The leaderboard checks the connected server every minute while open and idle. A dated snapshot appears when live standings are unavailable. Screenshots below include the test build and demonstration players. The public download remains 0.11.1.
 
 ## In a match
 
@@ -70,7 +72,7 @@ Choose an opponent by name or portrait. The left column shows threats to your ch
 
 ### Leaderboard
 
-Switch between EUW, EUNE, NA and KR to see the top 20 standings, LP, wins and losses. Veyra checks for changes every three minutes while the tab is open. Player names and top champions depend on regional coverage. The screenshot uses sample portraits and anonymized standings.
+Switch between EUW, EUNE, NA and KR to see the top 20 standings, LP, wins and losses. Use **Refresh** to check for changes. Player names and recent champion picks depend on regional coverage. The screenshot uses demonstration names and champion selections.
 
 ![Challenger standings with rank colors and region controls](./assets/07-Challenger.png)
 
