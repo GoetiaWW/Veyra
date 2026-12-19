@@ -32,13 +32,13 @@ Under **Overlays**, choose a corner and opacity. The optional tracker shows farm
 
 ## Players and news
 
-Click the Veyra logo to search for a player on their server, open a champion guide or catch up on [League news](https://www.leagueoflegends.com/en-us/news/). The Patch notes tab lists titles from [Riot](https://www.leagueoflegends.com/en-us/news/tags/patch-notes/) and the [League wiki](https://wiki.leagueoflegends.com/en-us/Patch). Open a title to read the article in Veyra.
+Select the Veyra logo to search for a player by server, open a champion guide or browse League news. Select a title in Patch notes to read the full article in Veyra.
 
 ![Player search, latest news and champions](./assets/start.png)
 
 ## Tier list
 
-Choose **Solo/Duo**, **Flex**, **ARAM**, **ARAM Mayhem** or **URF**. The ranked tables use [U.GG](https://u.gg/lol/tier-list) stats filtered by rank, server and role. Veyra sorts eligible picks by the lower bound of a 95% Wilson interval and assigns tiers by percentile within each role. Patch differences use percentage points for the world Emerald+ Solo/Duo snapshot. Mayhem uses [U.GG’s champion tiers](https://u.gg/lol/aram-mayhem-tier-list). [OP.GG’s URF rankings](https://op.gg/lol/modes/urf) use the last available URF patch, 26.04.
+Choose **Solo/Duo**, **Flex**, **ARAM**, **ARAM Mayhem** or **URF**. Filter ranked picks by rank, server and role. Veyra ranks eligible picks by the lower bound of a 95% Wilson interval, then assigns tiers by percentile within each role. Patch changes are measured in percentage points for the worldwide Emerald+ Solo/Duo sample. URF uses the last available snapshot from patch 26.04.
 
 ![Champion rankings with champion portraits and win rates](./assets/01-Tier-board.png)
 
@@ -58,9 +58,9 @@ Support guides show the World Atlas quest and all five reward options.
 
 ### Champion research
 
-Explore 1,723 published pro matches across 173 champions from [lolvvv](https://www.lolvvv.com/champion/Sion/probuilds). Filter by role and region, then select a game to see both compositions, spells, runes and final items. The One-tricks tab shows available [OP.GG champion specialists](https://op.gg/lol/leaderboards/champions/sion) and their reported builds. A leaderboard entry alone does not establish that a player exclusively uses one champion.
+Explore 1,723 pro matches across 173 champions. Filter by role and region, then open a match to see both teams, spells, runes and final items. One-tricks shows champion specialists and their reported builds where available.
 
-The Synergies tab combines published duo samples and recorded matches, keeping the samples separate. Abilities includes clips from [League of Legends](https://www.leagueoflegends.com/en-us/champions/sion/) where available.
+Synergies shows published duo results alongside recorded matches, with a separate sample size for each. Abilities includes video previews where available.
 
 ### Counters
 
@@ -70,7 +70,7 @@ Choose an opponent by name or portrait. The left column shows threats to your ch
 
 ### Leaderboard
 
-Switch between EUW, EUNE, NA and KR. Each region shows 20 players with top champions, LP, wins and losses. Veyra checks [OP.GG’s leaderboard](https://op.gg/lol/leaderboards/tier?region=euw) every three minutes while the tab is open. Updates depend on the source. This preview uses anonymized standings and sample champion portraits.
+Switch between EUW, EUNE, NA and KR to see the top 20 standings, LP, wins and losses. Veyra checks for changes every three minutes while the tab is open. Player names and top champions depend on regional coverage. The screenshot uses sample portraits and anonymized standings.
 
 ![Challenger standings with rank colors and region controls](./assets/07-Challenger.png)
 
@@ -106,7 +106,7 @@ Hover over the account name to browse saved profiles. Each day shows wins, losse
 
 ![Role-specific benchmarks and tier selector](./assets/rank-compare.png)
 
-The all-role averages come from [SenseOS](https://senseos.gg/guides/league-of-legends/cs-kda-and-game-length-by-rank/). Role comparisons use [EUW ranked match data](https://www.kaggle.com/datasets/heyitsfahd/lolgamesdataset) for Platinum through Challenger lobby averages and [Fogbreak](https://fogbreak.eu/numbers-by-rank/) for role medians. [Am I Tilted?](https://amitilted.com/stats) supplies NA benchmarks and [Gamercraft](https://www.gamercraft.com/blog-posts/lol-kda-cs-vision-benchmarks-by-rank) supplies lower-tier KDA medians. Where a source pools Master and above, the UI shows Master+. The [15-minute win estimate](https://fogbreak.eu/numbers-by-rank/gold-lead-at-15/) uses a historical gold difference by rank. It does not account for team compositions or objectives.
+Compare your results with published rank averages and role medians. Some samples group Master and higher ranks together as Master+. The 15-minute win estimate uses historical gold differences by rank. Team compositions and objectives can change the outcome.
 
 ## Matchups
 
@@ -124,7 +124,7 @@ Search either side by name and click a portrait, or open the compact picker from
   <img width="920" src="./assets/matchpicker.png" alt="A compact champion search window with the matchup visible in the background">
 </p>
 
-The app stores aggregate counts from 840,431 EUW ranked games played October 24 through November 22, 2026. These historical results come from [heyitsfahd’s LoLGamesDataset](https://www.kaggle.com/datasets/heyitsfahd/lolgamesdataset) (MIT). Individual match outcomes depend on more than the champions selected.
+The matchup table covers 840,431 EUW ranked games from October 24 through November 22, 2026. These historical averages come from heyitsfahd’s LoLGamesDataset (MIT).
 
 ## Project status
 
@@ -136,7 +136,7 @@ The experimental build includes automated ready checks, hovers, bans and spell s
 
 ## Privacy and credits
 
-Settings, champion mastery order, personal ban history and saved scoreboards, LP records and timelines stay on the user’s PC. The Leaderboard tab requests public regional standings. Player lookups send the requested Riot ID and region to OP.GG. Champion pool also checks U.GG. Pro photos load from lolvvv. The weekly version check contacts GitHub. A build lookup sends champion and role selections to OP.GG and U.GG. It excludes account IDs. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
+Settings, champion mastery order, ban history, saved scoreboards, LP records and timelines stay on your PC. Veyra requests regional standings, photos and build statistics from third-party services. Player searches send the requested Riot ID and region to external statistics providers. Build searches send the champion and role without your account ID. Weekly update checks contact GitHub. Champion portraits and names come from Riot Games.
 
 Veyra isn’t endorsed by Riot Games and doesn’t reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
