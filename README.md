@@ -8,13 +8,26 @@
 
 Veyra checks GitHub weekly while it’s running and idle. **Update** opens the release page in your browser. Download the MSI and open it to install the new version. You can also choose **Check for updates** from the tray menu.
 
-## In testing · 0.11.6
+## In testing · 0.11.8
+
+Select the **UK** or **Kuwait** flag beside your account to switch between English and Arabic. Veyra remembers your choice on this PC.
+
+Press **Ctrl**, then **X** to see both teams. Your row is highlighted in gold. Open **Overlays** while League is idle and select **Try the overlay** to practice with fictional players.
+
+![English overlay preview showing five lane matchups and fictional players](./assets/panel.png)
+
+<details>
+<summary>Compact rows in Arabic</summary>
+
+![Arabic preview of the same five matchups with compact rows](./assets/panel-ar.png)
+
+</details>
 
 **LP history** opens on the full season. Follow the colors as you move between ranks, switch between Solo/Duo and Flex, or zoom in on the last 20 or 100 points. Hover a solid point for its rank, LP and date. Select a linked point to open its match.
 
 ![Season LP history on a demonstration account, from Gold through Platinum to Emerald](./assets/lp-history.png)
 
-Your season record includes every ranked game League counts. The chart shows the rank readings Veyra has available. Solid dots mark recorded ranks. Hollow dots mark earlier estimates, which you can hide. Net LP uses the first and last recorded ranks in view.
+Your season record includes every ranked game League counts. The chart shows the rank readings Veyra has available. Solid dots mark recorded ranks. Hollow dots mark earlier estimates, which you can hide. Net LP uses the first and last recorded ranks in view. When a local season archive is available, expand a month to see recorded LP gains and losses. Daily readings stay separate from individual matches.
 
 **Season** breaks down your recorded matches by role and champion. **Next game** links one practice suggestion to the Solo/Duo games behind it.
 
@@ -22,7 +35,7 @@ Your season record includes every ranked game League counts. The chart shows the
 
 Choose a player’s name or portrait to open their public profile, recent matches and champion pool. Select **My profile** to return. Match and rank coverage depends on the server and the player’s privacy settings.
 
-The leaderboard checks the connected server every minute while open and idle. A dated snapshot appears when live standings are unavailable. Screenshots below include the test build and demonstration players. The public download remains 0.11.1.
+The leaderboard checks the connected server every minute while open and idle. When a live table is unavailable, Veyra shows the date of the most recent available standings. Screenshots below include the test build and demonstration players. The public download remains 0.11.1.
 
 ## In a match
 
@@ -30,13 +43,20 @@ Select **Live** in the champion guide to compare both teams. In draft, lane assi
 
 ![Live match preview with demo champions](./assets/live.png)
 
-Use **Ctrl+X** in a windowed or borderless match to see both teams, ranks where available, KDA, CS and the selected champion’s items. Drag the header to move the panel. Click outside or press Ctrl+X again to hide it.
+<details>
+<summary>Arabic matchup preview</summary>
 
-<p align="center"><img src="./assets/panel.png" width="688" alt="Compact team panel using demonstration players with a Sylas Jungle item path"></p>
+![Both teams in the Arabic champion guide with the lane estimate and matchup win rate](./assets/matchup-ar.png)
 
-Under **Overlays**, choose a corner and opacity. The optional tracker shows farming pace, estimated inventory value, objective reminders and a recommended skill order. The vision reminder uses time since the last vision score change. Choose up to three augments on the Mayhem page to pin during a game. These tiers measure popularity.
+</details>
 
-![Overlay controls and preview](./assets/overlays.png)
+In the test build, use **Ctrl+X** in a windowed or borderless match. Each row shows champions, levels, KDA, kill participation, CS and items. Public ranks, LP and win rates appear when available. Hover over a player for their season record, vision score, keystone and spells. Select a name to view the profile in Veyra.
+
+Drag the header to move the panel. Press **Ctrl+X** again or click outside to close it. In a live match that click also reaches the game.
+
+Under **Overlays**, turn on **Compact rows** for a smaller panel. Enable **Show for 12 seconds when players load** for a single automatic preview at match start. Reconnecting to the same match won’t trigger a second preview. Choose a corner and opacity for the tracker. The optional tracker shows farming pace, estimated inventory value, objective reminders and a recommended skill order. The vision reminder uses time since the last vision score change. Choose up to three augments on the Mayhem page to pin during a game. These tiers measure popularity.
+
+![Player board and tracker controls with fictional players](./assets/overlays.png)
 
 ## Players and news
 
@@ -54,7 +74,18 @@ Select a champion to compare rune pages, spells, items, matchups and a four-row 
 
 **Save item set** sends the previewed build to **Collection → Items** and checks the result. The guide, overlay and export share the same champion and role data. Item sets use patch 26.24 samples. Fewer than 100 core builds count as a small sample. Builds without reliable item data cannot be saved. Later item groups show options for each slot. Rune pages have their own controls. Every Jungle pair includes Smite. Choose D or F for Smite in Jungle and Flash in other roles. Keep preserves your current key where possible.
 
+In the test build, **Rune match** means the item path and your complete rune page appear in the same recommended build. The offline guide includes 684 such pairs across 173 champions. When a page has no match, the guide labels the available general or matchup build. Choose **Builds** to set a different path for that page and matchup during this session. Select **Use auto** to restore the recommendation.
+
 ![Fizz Jungle guide](./assets/jungle-build.png)
+
+<details>
+<summary>Preview an item set before saving</summary>
+
+**Save item set** shows the items in purchase order. You can include the selected rune page. Summoner spells stay unchanged.
+
+![Sion Jungle item set with the optional rune checkbox and Save item set button](./assets/save-items.png)
+
+</details>
 
 Edit either rune tree and the three stat shards. **Apply runes** checks the active page in League. Automatic rune and summoner spell imports have separate switches. A change made directly in League pauses automatic replacement of that page.
 
@@ -78,7 +109,7 @@ Choose an opponent by name or portrait. The left column shows threats to your ch
 
 ### Leaderboard
 
-Switch between EUW, EUNE, NA and KR to see the top 20 standings, LP, wins and losses. Use **Refresh** to check for changes. In the test build, hover over a champion group to see whether it reflects recent Solo/Duo picks or champion mastery. Availability varies by server. The screenshot uses demonstration names and champion selections.
+Switch between EUW, EUNE, NA and KR to see the top 20 standings, LP, wins and losses. Use **Refresh** to check for changes. In the test build, hover over the portraits to see the champion names and whether they represent recent Solo/Duo picks, most played champions or mastery. Public standings refresh every 15 minutes while you’re viewing that server and League is idle. Availability varies by server. The screenshot uses demonstration names and champion selections.
 
 ![Challenger standings with rank colors and region controls](./assets/07-Challenger.png)
 
