@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="./assets/banner.svg" width="100%" alt="Veyra for Windows — By Dev.Goetia">
 </p>
 
@@ -6,15 +6,17 @@
 
 <p align="center"><a href="https://github.com/GoetiaWW/Veyra/releases/download/v0.10.3/Veyra-0.10.3-Setup.msi"><strong>Download for Windows x64</strong></a> · <a href="https://github.com/GoetiaWW/Veyra/releases/tag/v0.10.3">Release notes and checksum</a></p>
 
+> Archived release. The screenshots use refreshed demonstration views. The original Windows installer is unchanged.
+
 ## In a match
 
 Press **Ctrl+X** for both teams, rank and win rate where available, KDA, CS and your item path. Drag the header to move the panel within League. Click outside or press Ctrl+X again to hide it. The shortcut is active while League has focus in a match. Use windowed or borderless mode.
 
-<p align="center"><img src="./assets/panel.png" width="688" alt="Compact team panel using demonstration players with a Sylas Jungle item path"></p>
+![Veyra team overview with demonstration players](./assets/panel.png)
 
 ## Players and news
 
-Click the Veyra logo to search for a player on their server, open a champion guide or catch up on [League news](https://www.leagueoflegends.com/en-us/news/). The Patch notes tab lists titles from [Riot](https://www.leagueoflegends.com/en-us/news/tags/patch-notes/) and the [League wiki](https://wiki.leagueoflegends.com/en-us/Patch). Open a title to read the article in Veyra.
+Select the Veyra logo to find a player on their server, open a champion guide or catch up on League news. Open **Patch notes** to read an article in Veyra.
 
 ![Player search, latest news and champions](./assets/start.png)
 
@@ -38,7 +40,7 @@ Support guides show the World Atlas quest and all five reward options.
 
 ![Nautilus Support guide](./assets/support-build.png)
 
-Guide data includes League recommendations and available samples from [OP.GG](https://op.gg/lol/champions), [U.GG](https://u.gg/lol/tier-list) and [OneTricks](https://www.onetricks.gg/champions/builds/Sion?role=jungle). Coverage varies by champion and role.
+This version combines League recommendations with published samples. Coverage varies by champion and role.
 
 ### Counters
 
@@ -48,7 +50,7 @@ Choose an opponent by name or portrait. The left column shows threats to your ch
 
 ### Leaderboard
 
-Switch between EUW, EUNE, NA and KR. Each region shows 20 players with top champions, LP, wins and losses. Veyra checks [OP.GG’s leaderboard](https://op.gg/lol/leaderboards/tier?region=euw) every three minutes while the tab is open. Updates depend on the source. This preview uses anonymized standings.
+Switch between EUW, EUNE, NA and KR to view the top 20 players, their champions, LP, wins and losses. The leaderboard checks for updates every three minutes while open. The preview uses sample standings.
 
 ![Challenger standings with rank colors and region controls](./assets/07-Challenger.png)
 
@@ -78,7 +80,7 @@ Hover over the account name to browse saved profiles. Each day shows wins, losse
 
 ![Role-specific benchmarks and tier selector](./assets/rank-compare.png)
 
-The all-role averages come from [SenseOS](https://senseos.gg/guides/league-of-legends/cs-kda-and-game-length-by-rank/). Role comparisons use [EUW ranked match data](https://www.kaggle.com/datasets/heyitsfahd/lolgamesdataset) for Platinum through Challenger lobby averages and [Fogbreak](https://fogbreak.eu/numbers-by-rank/) for role medians. [Am I Tilted?](https://amitilted.com/stats) supplies NA benchmarks and [Gamercraft](https://www.gamercraft.com/blog-posts/lol-kda-cs-vision-benchmarks-by-rank) supplies lower-tier KDA medians. Where a source pools Master and above, the UI shows Master+. The [15-minute win estimate](https://fogbreak.eu/numbers-by-rank/gold-lead-at-15/) uses a historical gold difference by rank. It does not account for team compositions or objectives.
+Rank comparisons use historical benchmarks for CS, KDA and vision. Some benchmarks group Master and higher ranks together. The 15-minute estimate uses the gold difference and rank. Team compositions and objectives fall outside that estimate.
 
 ## Matchups
 
@@ -96,7 +98,7 @@ Search either side by name and click a portrait, or open the compact picker from
   <img width="920" src="./assets/matchpicker.png" alt="A compact champion search window with the matchup visible in the background">
 </p>
 
-The app stores aggregate counts from 840,431 EUW ranked games played October 24 through November 22, 2026. These historical results come from [heyitsfahd’s LoLGamesDataset](https://www.kaggle.com/datasets/heyitsfahd/lolgamesdataset) (MIT). Individual match outcomes depend on more than the champions selected.
+Matchups use aggregate results from 840,431 EUW ranked games played from October 24 to November 22, 2026. Data credit goes to heyitsfahd’s LoLGamesDataset (MIT).
 
 ## Project status
 
@@ -108,7 +110,7 @@ The experimental build includes automated ready checks, hovers, bans and spell s
 
 ## Privacy and credits
 
-Settings, champion mastery order, personal ban history and saved scoreboards, LP records and timelines stay on the user’s PC. The Leaderboard tab requests public regional standings. Player lookups send the requested Riot ID and region to OP.GG. A build lookup sends champion and role selections to OP.GG and U.GG. It excludes account IDs. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
+Settings, mastery order, ban history, scoreboards, LP records and timelines stay on your PC. This release uses external statistics services for standings and searches. Player searches send the requested Riot ID and region. Build lookups send the champion and role without an account ID. Champion artwork and names come from Riot Games.
 
 Veyra isn’t endorsed by Riot Games and doesn’t reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
