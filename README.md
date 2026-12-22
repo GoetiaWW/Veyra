@@ -12,7 +12,7 @@
 </p>
 
 <p align="center"><strong>A League of Legends companion for Windows</strong><br>English · عربي خليجي</p>
-<p align="center"><a href="https://github.com/GoetiaWW/Veyra/releases/download/v0.11.13/Veyra-0.11.13-Setup.msi"><strong>Download Veyra 0.11.13 for Windows x64</strong></a> &nbsp; · &nbsp; <a href="https://github.com/GoetiaWW/Veyra/releases/latest">Release notes and checksums</a></p>
+<p align="center"><a href="https://updates.goetia.app/download"><strong>Download Veyra for Windows x64</strong></a> &nbsp; · &nbsp; <a href="https://github.com/GoetiaWW/Veyra/releases/latest">Release notes and checksums</a></p>
 
 Explore a champion, compare builds and review your games. Downloads and updates are free. You can use Veyra without creating an account.
 
