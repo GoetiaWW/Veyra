@@ -6,6 +6,8 @@
 
 <p align="center"><a href="https://github.com/GoetiaWW/Veyra/releases/download/v0.11.0/Veyra-0.11.0-Setup.msi"><strong>Download for Windows x64</strong></a> · <a href="https://github.com/GoetiaWW/Veyra/releases/tag/v0.11.0">Release notes and checksum</a></p>
 
+> Archived release. The screenshots use refreshed demonstration views. The original Windows installer is unchanged.
+
 Veyra checks GitHub weekly while it’s running and idle. **Update** opens the release page in your browser. Download the MSI and open it to install the new version. You can also choose **Check for updates** from the tray menu.
 
 ## In a match
@@ -16,7 +18,7 @@ Select **Live** in the champion guide to compare both teams. In draft, lane assi
 
 Use **Ctrl+X** in a windowed or borderless match to see both teams, ranks where available, KDA, CS and the selected champion’s items. Drag the header to move the panel. Click outside or press Ctrl+X again to hide it.
 
-<p align="center"><img src="./assets/panel.png" width="688" alt="Compact team panel using demonstration players with a Sylas Jungle item path"></p>
+![Veyra team overview with demonstration players](./assets/panel.png)
 
 Under **Overlays**, choose a corner and opacity. The optional tracker shows farming pace, estimated inventory value, objective reminders and a recommended skill order. The vision reminder uses time since the last vision score change. Choose up to three augments on the Mayhem page to pin during a game. These tiers measure popularity.
 
@@ -24,13 +26,13 @@ Under **Overlays**, choose a corner and opacity. The optional tracker shows farm
 
 ## Players and news
 
-Click the Veyra logo to search for a player on their server, open a champion guide or catch up on [League news](https://www.leagueoflegends.com/en-us/news/). The Patch notes tab lists titles from [Riot](https://www.leagueoflegends.com/en-us/news/tags/patch-notes/) and the [League wiki](https://wiki.leagueoflegends.com/en-us/Patch). Open a title to read the article in Veyra.
+Select the Veyra logo to find a player on their server, open a champion guide or catch up on League news. Open **Patch notes** to read an article in Veyra.
 
 ![Player search, latest news and champions](./assets/start.png)
 
 ## Tier list
 
-Choose **Solo/Duo**, **Flex**, **ARAM**, **ARAM Mayhem** or **URF**. The ranked tables use [U.GG](https://u.gg/lol/tier-list) stats filtered by rank, server and role. Veyra sorts eligible picks by the lower bound of a 95% Wilson interval and assigns tiers by percentile within each role. Patch differences use percentage points for the world Emerald+ Solo/Duo snapshot. Mayhem uses [U.GG’s champion tiers](https://u.gg/lol/aram-mayhem-tier-list). [OP.GG’s URF rankings](https://op.gg/lol/modes/urf) use the last available URF patch, 26.04.
+Choose **Solo/Duo**, **Flex**, **ARAM**, **ARAM Mayhem** or **URF**. Filter ranked results by rank, server and role. Each ranked tier compares champions in the same role and accounts for sample size. Patch changes use the worldwide Emerald+ Solo/Duo sample. URF uses patch 26.04.
 
 ![Champion rankings with champion portraits and win rates](./assets/01-Tier-board.png)
 
@@ -50,9 +52,9 @@ Support guides show the World Atlas quest and all five reward options.
 
 ### Champion research
 
-Explore 1,723 published pro matches across 173 champions from [lolvvv](https://www.lolvvv.com/champion/Sion/probuilds). Filter by role and region, then select a game to see both compositions, spells, runes and final items. The One-tricks tab shows available [OP.GG champion specialists](https://op.gg/lol/leaderboards/champions/sion) and their reported builds. A leaderboard entry alone does not establish that a player exclusively uses one champion.
+Filter published matches by role or region. Open a match to see both teams, spells, runes and final items. The specialist view shows players and their reported builds when available.
 
-The Synergies tab combines published duo samples and recorded matches, keeping the samples separate. Abilities includes clips from [League of Legends](https://www.leagueoflegends.com/en-us/champions/sion/) where available.
+Synergies keeps published duo statistics separate from recorded matches. Abilities includes clips when available.
 
 ### Counters
 
@@ -62,7 +64,7 @@ Choose an opponent by name or portrait. The left column shows threats to your ch
 
 ### Leaderboard
 
-Switch between EUW, EUNE, NA and KR. Each region shows 20 players with top champions, LP, wins and losses. Veyra checks [OP.GG’s leaderboard](https://op.gg/lol/leaderboards/tier?region=euw) every three minutes while the tab is open. Updates depend on the source. This preview uses anonymized standings.
+Switch between EUW, EUNE, NA and KR to view the top 20 players, their champions, LP, wins and losses. The leaderboard checks for updates every three minutes while open. The preview uses sample standings.
 
 ![Challenger standings with rank colors and region controls](./assets/07-Challenger.png)
 
@@ -98,7 +100,7 @@ Hover over the account name to browse saved profiles. Each day shows wins, losse
 
 ![Role-specific benchmarks and tier selector](./assets/rank-compare.png)
 
-The all-role averages come from [SenseOS](https://senseos.gg/guides/league-of-legends/cs-kda-and-game-length-by-rank/). Role comparisons use [EUW ranked match data](https://www.kaggle.com/datasets/heyitsfahd/lolgamesdataset) for Platinum through Challenger lobby averages and [Fogbreak](https://fogbreak.eu/numbers-by-rank/) for role medians. [Am I Tilted?](https://amitilted.com/stats) supplies NA benchmarks and [Gamercraft](https://www.gamercraft.com/blog-posts/lol-kda-cs-vision-benchmarks-by-rank) supplies lower-tier KDA medians. Where a source pools Master and above, the UI shows Master+. The [15-minute win estimate](https://fogbreak.eu/numbers-by-rank/gold-lead-at-15/) uses a historical gold difference by rank. It does not account for team compositions or objectives.
+Rank comparisons use historical benchmarks for CS, KDA and vision. Some benchmarks group Master and higher ranks together. The 15-minute estimate uses the gold difference and rank. Team compositions and objectives fall outside that estimate.
 
 ## Matchups
 
@@ -116,7 +118,7 @@ Search either side by name and click a portrait, or open the compact picker from
   <img width="920" src="./assets/matchpicker.png" alt="A compact champion search window with the matchup visible in the background">
 </p>
 
-The app stores aggregate counts from 840,431 EUW ranked games played October 24 through November 22, 2026. These historical results come from [heyitsfahd’s LoLGamesDataset](https://www.kaggle.com/datasets/heyitsfahd/lolgamesdataset) (MIT). Individual match outcomes depend on more than the champions selected.
+Matchups use aggregate results from 840,431 EUW ranked games played from October 24 to November 22, 2026. Data credit goes to heyitsfahd’s LoLGamesDataset (MIT).
 
 ## Project status
 
@@ -128,7 +130,7 @@ The experimental build includes automated ready checks, hovers, bans and spell s
 
 ## Privacy and credits
 
-Settings, champion mastery order, personal ban history and saved scoreboards, LP records and timelines stay on the user’s PC. The Leaderboard tab requests public regional standings. Player lookups send the requested Riot ID and region to OP.GG. Champion pool also checks U.GG. Pro photos load from lolvvv. The weekly version check contacts GitHub. A build lookup sends champion and role selections to OP.GG and U.GG. It excludes account IDs. Champion portraits and names come from [Riot Data Dragon](https://developer.riotgames.com/docs/lol#data-dragon).
+Settings, mastery order, ban history, scoreboards, LP records and timelines stay on your PC. This release uses external statistics services for standings and searches. Player searches send the requested Riot ID and region. Build lookups send the champion and role without an account ID. Champion pool requests and professional player photos also use external services. Update checks contact GitHub. Champion artwork and names come from Riot Games.
 
 Veyra isn’t endorsed by Riot Games and doesn’t reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
